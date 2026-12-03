@@ -37,8 +37,8 @@ decision recorded.
 
 | Id | Severity | Finding | Status |
 |---|---|---|---|
-| WS-01 | High if the function answers a direct POST (not tried), else Low | The form webhook writes any key of the site's private stores: the id it is sent becomes a path | Open |
-| WS-03 | Low | The pages' policy allows inline script | Open |
+| WS-01 | High if the function answers a direct POST (not tried), else Low | The form webhook writes any key of the site's private stores: the id it is sent becomes a path | Remedies 1 and 3 fixed `4b5b605`; remedy 2 open; the direct POST still not tried |
+| WS-03 | Low | The pages' policy allows inline script | Part: `object-src 'none'` `4b5b605`; the hashes open |
 | WS-04 | Low | The emergency passphrase has a delay and no count of tries | Open |
 | WS-05 | Low | The sign-in's return address is built from the request's `Host` unless `ADMIN_HOST` is set | Open |
 | WS-06 | Low | The hit beacon writes one record for every POST, with no limit | Open |
